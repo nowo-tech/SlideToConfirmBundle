@@ -25,6 +25,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Dev dependency: jsdom 31.2. Its `setPointerCapture` throws for synthetic pointer ids, so the Vitest pointer-capture stub now always replaces it. No runtime change; assets rebuilt.
+
 ## [1.3.2] - 2026-12-13
 
 ### Changed
