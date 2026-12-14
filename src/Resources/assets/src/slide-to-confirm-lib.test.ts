@@ -29,10 +29,10 @@ beforeEach(() => {
   delete (globalThis as { __nowoScriptBannerNames?: unknown }).__nowoScriptBannerNames;
 });
 
+// jsdom 31.2 implements setPointerCapture and throws NotFoundError for the synthetic pointer ids used here,
+// so the stub always replaces it (older jsdom had no implementation at all).
 function stubPointerCapture(): void {
-  if (typeof HTMLElement.prototype.setPointerCapture !== 'function') {
-    HTMLElement.prototype.setPointerCapture = function setPointerCapture(): void {};
-  }
+  HTMLElement.prototype.setPointerCapture = function setPointerCapture(): void {};
 }
 
 function pointerEvent(type: string, pointerId: number, clientX: number): Event {
