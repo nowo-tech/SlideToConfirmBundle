@@ -2,7 +2,7 @@
 
 **Baseline spec**: [`spec.md`](spec.md)  
 **Package**: `nowo-tech/slide-to-confirm-bundle`  
-**Last audited**: 2026-10-20
+**Last audited**: 2026-12-17
 
 Every file under `src/` is listed exactly once. Co-located Vitest files are included as `FR-TEST-TS-001`; `Resources/public/*` are build outputs of the named sources (`FR-BUILD-001`).
 
@@ -73,6 +73,8 @@ Every file under `src/` is listed exactly once. Co-located Vitest files are incl
 | --- | --- |
 | `Resources/assets/controllers/slide_to_confirm_controller.test.ts` | FR-TEST-TS-001 |
 | `Resources/assets/src/logger.test.ts` | FR-TEST-TS-001 |
+| `Resources/assets/src/logger-once.test.ts` | FR-TEST-TS-001 |
+| `Resources/assets/src/logger-quiet.test.ts` | FR-TEST-TS-001 |
 | `Resources/assets/src/nowo-slide-to-confirm-element.test.ts` | FR-TEST-TS-001 |
 | `Resources/assets/src/slide-to-confirm-lib.test.ts` | FR-TEST-TS-001 |
 
@@ -105,9 +107,9 @@ Every file under `src/` is listed exactly once. Co-located Vitest files are incl
 | Twig | 1 |
 | Twig form themes | 12 |
 | TypeScript / CSS sources | 7 |
-| TypeScript tests (co-located Vitest) | 4 |
+| TypeScript tests (co-located Vitest) | 6 |
 | Build outputs | 2 |
 | Translations | 7 |
-| **Total production sources** | **44** |
+| **Total production sources** | **46** |
 
-Audit command: `git ls-files src | wc -l` → 44.
+Audit command: `git ls-files src | wc -l` → 46.

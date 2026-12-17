@@ -2,7 +2,7 @@
 
 **Feature branch**: `001-baseline`  
 **Package**: `nowo-tech/slide-to-confirm-bundle`  
-**Code inventory**: [`code-inventory.md`](code-inventory.md) (44/44 files under `src/`)  
+**Code inventory**: [`code-inventory.md`](code-inventory.md) (46/46 files under `src/`)  
 **Related docs**: [`docs/SPEC-DRIVEN-DEVELOPMENT.md`](../../docs/SPEC-DRIVEN-DEVELOPMENT.md), [`docs/USAGE.md`](../../docs/USAGE.md), [`docs/CONFIGURATION.md`](../../docs/CONFIGURATION.md), [`docs/THEMING.md`](../../docs/THEMING.md), [`docs/FRANKENPHP-WORKER-AUDIT.md`](../../docs/FRANKENPHP-WORKER-AUDIT.md)
 
 ## Summary
@@ -66,7 +66,7 @@ Grouped by domain; the legacy numeric IDs (FR-1 … FR-9) are kept in brackets f
 
 ## Success criteria
 
-- **SC-001**: [`code-inventory.md`](code-inventory.md) maps **44/44** files under `src/` (audited 2026-10-20; `git ls-files src | wc -l`).
+- **SC-001**: [`code-inventory.md`](code-inventory.md) maps **46/46** files under `src/` (audited 2026-12-17; `git ls-files src | wc -l`).
 - **SC-002**: FrankenPHP worker audit (`docs/FRANKENPHP-WORKER-AUDIT.md`) documents compatibility with kernel reuse; PHPStan classic + worker-no-kernel-reset rulesets pass with no ignores.
 - **SC-003**: Built `src/Resources/public/slide-to-confirm.js` contains no `createElement("style")` / style-append inject; USAGE documents separate CSS + JS includes.
 - **SC-004**: `composer qa` (CS, PHPStan, PHPUnit) and `pnpm test` (Vitest) pass.
